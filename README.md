@@ -25,7 +25,7 @@
 
 ### 动作 / 武打（74）
 
-**[ YAML 跑酷电影级序列 ](https://x.com/yudotanaka/status/2079900274064490842)** · @@yudotanaka · 来源 `learnprompt`
+**[ YAML 跑酷电影级序列 ](https://x.com/yudotanaka/status/2079900274064490842)** · @@yudotanaka
 
 <img src="https://media.goodcase.ai/media/poster/yaml-629d172a4820.jpg" width="240" alt="YAML 跑酷电影级序列" />
 
@@ -178,7 +178,7 @@ output_rules:
 
 ---
 
-**[ 写实男性网红故事板 ](https://x.com/Shorelyn_/status/2079066277650600170)** · @@Shorelyn_ · 来源 `learnprompt`
+**[ 写实男性网红故事板 ](https://x.com/Shorelyn_/status/2079066277650600170)** · @@Shorelyn_
 
 <img src="https://media.goodcase.ai/media/poster/case-58e736edb65c.jpg" width="240" alt="写实男性网红故事板" />
 
@@ -218,7 +218,7 @@ M-01. Hongdae Busking Street & Tattoo Shop Tour
 
 ---
 
-**[ Water Walking Xianxia Fraud ](https://x.com/Soranlan/status/2081379282442420321)** · @@Soranlan · 来源 `learnprompt`
+**[ Water Walking Xianxia Fraud ](https://x.com/Soranlan/status/2081379282442420321)** · @@Soranlan
 
 <img src="https://media.goodcase.ai/media/poster/water-walking-xianxia-fraud.jpg" width="240" alt="Water Walking Xianxia Fraud" />
 
@@ -232,7 +232,7 @@ M-01. Hongdae Busking Street & Tattoo Shop Tour
 
 ---
 
-**[ 电影级动漫魔法剑战 ](https://x.com/haruuraeadss/status/2080539077603172597)** · @@haruuraeadss · 来源 `learnprompt`
+**[ 电影级动漫魔法剑战 ](https://x.com/haruuraeadss/status/2080539077603172597)** · @@haruuraeadss
 
 <img src="https://media.goodcase.ai/media/poster/case-c32e6c3bb2c5.jpg" width="240" alt="电影级动漫魔法剑战" />
 
@@ -298,7 +298,7 @@ Aの攻撃色とBの防御色が別々に立ち上がり、中心の狭い白熱
 
 ---
 
-**[ 混合现实家居 Vlog 动画 ](https://x.com/johnAGI168/status/2080168687072379128)** · @@johnAGI168 · 来源 `learnprompt`
+**[ 混合现实家居 Vlog 动画 ](https://x.com/johnAGI168/status/2080168687072379128)** · @@johnAGI168
 
 <img src="https://media.goodcase.ai/media/poster/vlog-9e1f21c2fdf5.jpg" width="240" alt="混合现实家居 Vlog 动画" />
 
@@ -343,7 +343,7 @@ Aの攻撃色とBの防御色が別々に立ち上がり、中心の狭い白熱
 
 ---
 
-**[ 3D 烘焙动画序列 ](https://x.com/HaniaAi12/status/2076979039747920309)** · @@HaniaAi12 · 来源 `learnprompt`
+**[ 3D 烘焙动画序列 ](https://x.com/HaniaAi12/status/2076979039747920309)** · @@HaniaAi12
 
 <img src="https://media.goodcase.ai/media/poster/3d-f194855e4246.jpg" width="240" alt="3D 烘焙动画序列" />
 
@@ -379,7 +379,7 @@ Important: Treat the uploaded storyboard only as a reference. Never animate the 
 
 ---
 
-**[ 电影感生活 Vlog 提示词 ](https://x.com/ElsaSofia__AI/status/2091345498909319528)** · @@ElsaSofia__AI · 来源 `learnprompt`
+**[ 电影感生活 Vlog 提示词 ](https://x.com/ElsaSofia__AI/status/2091345498909319528)** · @@ElsaSofia__AI
 
 <img src="https://media.goodcase.ai/media/poster/vlog-543a49303376.jpg" width="240" alt="电影感生活 Vlog 提示词" />
 
@@ -393,7 +393,7 @@ DURATION: 20 seconds ASPECT RATIO: 16:9 STYLE: Ultra-photorealistic live-action 
 
 ---
 
-**[ Cinematic Anime Martial Arts Training Ground ](https://x.com/TechieBySA/status/2081405410464972870)** · @@TechieBySA · 来源 `learnprompt`
+**[ Cinematic Anime Martial Arts Training Ground ](https://x.com/TechieBySA/status/2081405410464972870)** · @@TechieBySA
 
 <img src="https://media.goodcase.ai/media/poster/cinematic-anime-martial-arts-training-ground.jpg" width="240" alt="Cinematic Anime Martial Arts Training Ground" />
 
@@ -444,7 +444,7 @@ Cinematic cel-shaded 3D anime, semi-realistic CGI, hand-painted textures, Unreal
 
 ---
 
-**[ 智能手机拍摄的海滩一日游回忆 ](https://x.com/Goodmanprotocol/status/2079189509586260101)** · @@Goodmanprotocol · 来源 `learnprompt`
+**[ 智能手机拍摄的海滩一日游回忆 ](https://x.com/Goodmanprotocol/status/2079189509586260101)** · @@Goodmanprotocol
 
 <img src="https://media.goodcase.ai/media/poster/smartphone-beach-day-memories.jpg" width="240" alt="智能手机拍摄的海滩一日游回忆" />
 
@@ -506,7 +506,7 @@ IMPORTANT GENERATION REQUIREMENTS:
 
 ---
 
-**[ 末日韩式天台恐怖片 ](https://x.com/doctorwasif/status/2090305873373810874)** · @@doctorwasif · 来源 `learnprompt`
+**[ 末日韩式天台恐怖片 ](https://x.com/doctorwasif/status/2090305873373810874)** · @@doctorwasif
 
 <img src="https://media.goodcase.ai/cases/eaeddab55dea.jpg" width="240" alt="末日韩式天台恐怖片" />
 
@@ -533,7 +533,7 @@ IMPORTANT GENERATION REQUIREMENTS:
 
 ### 电影 / 剧情（72）
 
-**[ 女子在动物园拍照时遭狮子突袭 ](https://x.com/Aiwithmaha/status/2111646777187450940)** · @@Aiwithmaha · 来源 `learnprompt`
+**[ 女子在动物园拍照时遭狮子突袭 ](https://x.com/Aiwithmaha/status/2111646777187450940)** · @@Aiwithmaha
 
 <img src="https://media.goodcase.ai/cases/adeac5069260.jpg" width="240" alt="女子在动物园拍照时遭狮子突袭" />
 
@@ -547,7 +547,7 @@ Create a 20-second cinematic, ultra-realistic AI video featuring a young Korean 
 
 ---
 
-**[ 电影感酸种面包烘焙延时摄影 ](https://x.com/Caden_Flux/status/2070862852735594771)** · @@Caden_Flux · 来源 `learnprompt`
+**[ 电影感酸种面包烘焙延时摄影 ](https://x.com/Caden_Flux/status/2070862852735594771)** · @@Caden_Flux
 
 <img src="https://media.goodcase.ai/media/poster/case-179a06586ce5.jpg" width="240" alt="电影感酸种面包烘焙延时摄影" />
 
@@ -585,7 +585,7 @@ soft window light from left, 9:16 widescreen.
 
 ---
 
-**[ 可爱兔兔厨师动漫烹饪 ](https://x.com/Jiade05/status/2080643134011412961)** · @@Jiade05 · 来源 `learnprompt`
+**[ 可爱兔兔厨师动漫烹饪 ](https://x.com/Jiade05/status/2080643134011412961)** · @@Jiade05
 
 <img src="https://media.goodcase.ai/media/poster/case-3d49f00e65c0.jpg" width="240" alt="可爱兔兔厨师动漫烹饪" />
 
@@ -630,7 +630,7 @@ No face, no full body, no realistic human, no scary bunny, no dark mood, no burn
 
 ---
 
-**[ 受伤女舞者在舞蹈室角落独自休息 ](https://x.com/Lianaalane/status/2109876446089134244)** · @@Lianaalane · 来源 `learnprompt`
+**[ 受伤女舞者在舞蹈室角落独自休息 ](https://x.com/Lianaalane/status/2109876446089134244)** · @@Lianaalane
 
 <img src="https://media.goodcase.ai/cases/4ae95e2d6c18.jpg" width="240" alt="受伤女舞者在舞蹈室角落独自休息" />
 
@@ -644,7 +644,7 @@ Create a 30-second, ultra-realistic cinematic video featuring a beautiful young 
 
 ---
 
-**[ 散落乐谱间静卧的忧郁女子 ](https://x.com/ariaxawan/status/2112549449138651280)** · @@ariaxawan · 来源 `learnprompt`
+**[ 散落乐谱间静卧的忧郁女子 ](https://x.com/ariaxawan/status/2112549449138651280)** · @@ariaxawan
 
 <img src="https://media.goodcase.ai/cases/88071f571a3d.jpg" width="240" alt="散落乐谱间静卧的忧郁女子" />
 
@@ -670,7 +670,7 @@ Critical requirement: Create a true five-shot cinematic beauty film, not a singl
 
 ---
 
-**[ 超治愈 ASMR Vlog ](https://x.com/sebatheepan/status/2080942778293313949)** · @@sebatheepan · 来源 `learnprompt`
+**[ 超治愈 ASMR Vlog ](https://x.com/sebatheepan/status/2080942778293313949)** · @@sebatheepan
 
 <img src="https://media.goodcase.ai/media/poster/asmr-vlog-db7f7a2ad923.jpg" width="240" alt="超治愈 ASMR Vlog" />
 
@@ -684,7 +684,7 @@ CAMERA / LOOK: Propped Mini DV camera on a wooden deck ledge, surrounded by risi
 
 ---
 
-**[ 战壕里戴钢盔的橘猫士兵 ](https://x.com/Aiwithmaha/status/2105847315609293134)** · @@Aiwithmaha · 来源 `learnprompt`
+**[ 战壕里戴钢盔的橘猫士兵 ](https://x.com/Aiwithmaha/status/2105847315609293134)** · @@Aiwithmaha
 
 <img src="https://media.goodcase.ai/cases/5a2683ecf9f3.jpg" width="240" alt="战壕里戴钢盔的橘猫士兵" />
 
@@ -698,7 +698,7 @@ Create a 15-second vertical 9:16 photorealistic cinematic video of a cute orange
 
 ---
 
-**[ 昭和时代复古客厅场景 ](https://x.com/SanShiroH_X/status/2081189582553657528)** · @@SanShiroH_X · 来源 `learnprompt`
+**[ 昭和时代复古客厅场景 ](https://x.com/SanShiroH_X/status/2081189582553657528)** · @@SanShiroH_X
 
 <img src="https://media.goodcase.ai/media/poster/case-a845e1418b39.jpg" width="240" alt="昭和时代复古客厅场景" />
 
@@ -712,7 +712,7 @@ Create a 15-second vertical 9:16 photorealistic cinematic video of a cute orange
 
 ---
 
-**[ 雨天清晨窗边享用自制三明治 ](https://x.com/iamahmedfaraz66/status/2124518482918486393)** · @@iamahmedfaraz66 · 来源 `learnprompt`
+**[ 雨天清晨窗边享用自制三明治 ](https://x.com/iamahmedfaraz66/status/2124518482918486393)** · @@iamahmedfaraz66
 
 <img src="https://media.goodcase.ai/cases/3fb10cd1ab1b.jpg" width="240" alt="雨天清晨窗边享用自制三明治" />
 
@@ -737,7 +737,7 @@ She carries the sandwich to the window, sits comfortably with a steaming cup of 
 
 ---
 
-**[ 电影感韩国市场购物之旅 ](https://x.com/ayzalnooor24521/status/2095356156487127394)** · @@ayzalnooor24521 · 来源 `learnprompt`
+**[ 电影感韩国市场购物之旅 ](https://x.com/ayzalnooor24521/status/2095356156487127394)** · @@ayzalnooor24521
 
 <img src="https://media.goodcase.ai/media/poster/case-429376496e25.jpg" width="240" alt="电影感韩国市场购物之旅" />
 
@@ -782,7 +782,7 @@ Important: Keep the same girl's identity and appearance consistent in every shot
 
 ### 动漫 / 风格化（7）
 
-**[ 故障艺术风格多维度人脸变形 ](https://x.com/Ushizaru_LAB/status/2081258810405175362)** · @@Ushizaru_LAB · 来源 `learnprompt`
+**[ 故障艺术风格多维度人脸变形 ](https://x.com/Ushizaru_LAB/status/2081258810405175362)** · @@Ushizaru_LAB
 
 <img src="https://media.goodcase.ai/media/poster/case-5c32e2bac894.jpg" width="240" alt="故障艺术风格多维度人脸变形" />
 
@@ -796,7 +796,7 @@ Important: Keep the same girl's identity and appearance consistent in every shot
 
 ---
 
-**[ 日式动画风格麻婆豆腐烹饪过程 ](https://x.com/ozuozuai99/status/2078854293818622124)** · @@ozuozuai99 · 来源 `learnprompt`
+**[ 日式动画风格麻婆豆腐烹饪过程 ](https://x.com/ozuozuai99/status/2078854293818622124)** · @@ozuozuai99
 
 <img src="https://media.goodcase.ai/media/poster/case-ce63bf146d4e.jpg" width="240" alt="日式动画风格麻婆豆腐烹饪过程" />
 
@@ -834,7 +834,7 @@ Important: Keep the same girl's identity and appearance consistent in every shot
 
 ---
 
-**[ 动漫 DJ 女孩俱乐部表演 ](https://x.com/Yuupapa_free/status/2080550617043587535)** · @@Yuupapa_free · 来源 `learnprompt`
+**[ 动漫 DJ 女孩俱乐部表演 ](https://x.com/Yuupapa_free/status/2080550617043587535)** · @@Yuupapa_free
 
 <img src="https://media.goodcase.ai/media/poster/dj-0f7bed87d7ec.jpg" width="240" alt="动漫 DJ 女孩俱乐部表演" />
 
@@ -848,7 +848,7 @@ anime style、10秒、one-take、カットなし。少女を主役として同�
 
 ---
 
-**[ 动漫花卉书签 ASMR ](https://x.com/noorwithwifi/status/2076415711375970372)** · @@noorwithwifi · 来源 `learnprompt`
+**[ 动漫花卉书签 ASMR ](https://x.com/noorwithwifi/status/2076415711375970372)** · @@noorwithwifi
 
 <img src="https://media.goodcase.ai/media/poster/asmr-b99180475dc6.jpg" width="240" alt="动漫花卉书签 ASMR" />
 
@@ -862,7 +862,7 @@ ASMR anime scene of hands creating a pressed-flower bookmark on a warm wooden de
 
 ---
 
-**[ 手绘 2D 日本料理动画 ](https://x.com/riotboy2024/status/2092217560788000816)** · @@riotboy2024 · 来源 `learnprompt`
+**[ 手绘 2D 日本料理动画 ](https://x.com/riotboy2024/status/2092217560788000816)** · @@riotboy2024
 
 <img src="https://media.goodcase.ai/media/poster/2d-38a41133eab1.jpg" width="240" alt="手绘 2D 日本料理动画" />
 
@@ -920,7 +920,7 @@ ASMR anime scene of hands creating a pressed-flower bookmark on a warm wooden de
 
 ---
 
-**[ 暗黑奇幻动漫召唤仪式 ](https://x.com/ontm0422ai/status/2080913136178397407)** · @@ontm0422ai · 来源 `learnprompt`
+**[ 暗黑奇幻动漫召唤仪式 ](https://x.com/ontm0422ai/status/2080913136178397407)** · @@ontm0422ai
 
 <img src="https://media.goodcase.ai/media/poster/case-5c6186d655a1.jpg" width="240" alt="暗黑奇幻动漫召唤仪式" />
 
@@ -1280,7 +1280,7 @@ ASMR anime scene of hands creating a pressed-flower bookmark on a warm wooden de
 
 ---
 
-**[ 魔幻都市奇幻战斗动画 ](https://x.com/haruuraeadss/status/2080976327231107259)** · @@haruuraeadss · 来源 `learnprompt`
+**[ 魔幻都市奇幻战斗动画 ](https://x.com/haruuraeadss/status/2080976327231107259)** · @@haruuraeadss
 
 <img src="https://media.goodcase.ai/media/poster/case-16429da4be7b.jpg" width="240" alt="魔幻都市奇幻战斗动画" />
 
@@ -1319,7 +1319,7 @@ ASMR anime scene of hands creating a pressed-flower bookmark on a warm wooden de
 
 ### 广告 / 商业（6）
 
-**[ 触感剪纸风格产品展示 ](https://x.com/thesocialalpha_/status/2073075642996777159)** · @@thesocialalpha_ · 来源 `learnprompt`
+**[ 触感剪纸风格产品展示 ](https://x.com/thesocialalpha_/status/2073075642996777159)** · @@thesocialalpha_
 
 <img src="https://media.goodcase.ai/media/poster/case-7aea1313f63b.jpg" width="240" alt="触感剪纸风格产品展示" />
 
@@ -1342,7 +1342,7 @@ Constraints: no new text, no misspellings, no duplicated labels, no warped produ
 
 ---
 
-**[ 吉卜力风格 Starbucks 广告 ](https://x.com/noorwithwifi/status/2080914390782779861)** · @@noorwithwifi · 来源 `learnprompt`
+**[ 吉卜力风格 Starbucks 广告 ](https://x.com/noorwithwifi/status/2080914390782779861)** · @@noorwithwifi
 
 <img src="https://media.goodcase.ai/media/poster/starbucks-739b454ab5c1.jpg" width="240" alt="吉卜力风格 Starbucks 广告" />
 
@@ -1356,7 +1356,7 @@ Create a 35-second anime/Ghibli-inspired 2D commercial for Starbucks Bottled Cof
 
 ---
 
-**[ 高端巧克力棒 UGC 广告提示词 ](https://x.com/abs_uiux/status/2080969538032611779)** · @@abs_uiux · 来源 `learnprompt`
+**[ 高端巧克力棒 UGC 广告提示词 ](https://x.com/abs_uiux/status/2080969538032611779)** · @@abs_uiux
 
 <img src="https://media.goodcase.ai/media/poster/ugc-6f13437e4b40.jpg" width="240" alt="高端巧克力棒 UGC 广告提示词" />
 

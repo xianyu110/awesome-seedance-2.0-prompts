@@ -1,7 +1,7 @@
 # 自动同步案例库（Seedance 2.0）
 
 > 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
-> 共 **200** 条案例，最后同步：**2026-12-20**。结构化数据见 `data/cases.json`。
+> 共 **201** 条案例，最后同步：**2026-12-24**。结构化数据见 `data/cases.json`。
 
 ## 案例目录
 
@@ -22,7 +22,7 @@
 - [消散的绳索吊桥峡谷](https://x.com/zyvaoz/status/2081398750996746385) — @zyvaoz · `Seedance 2.0` · 来源 `learnprompt`
 - [7.4. Image-to-Video Physics Animation](https://github.com/ZeroLu/awesome-seedance/blob/main/README.md) — How to make remarkable videos with Seedance 2.0 · `Seedance 2.0` · 来源 `zerolu`
 
-### 动作 / 武打（86）
+### 动作 / 武打（87）
 
 - [YAML 跑酷电影级序列](https://x.com/yudotanaka/status/2079900274064490842) — @yudotanaka · `Seedance 2.0` · 来源 `learnprompt`
 - [1.3. Wong Kar-wai Film Style (Rainy Phone Booth Scene)](https://x.com/johnAGI168/status/2020415877993156966?s=20) — johnAGI168 · `Seedance 2.0` · 来源 `zerolu`
@@ -110,6 +110,7 @@
 - [硬核科幻动漫剪辑](https://x.com/itsPixieVerse/status/2081161446671651074) — @itsPixieVerse · `Seedance 2.0` · 来源 `learnprompt`
 - [5.2. Nezha and Ao Bing Ice-Fire Clash (Space-Time Folding)](https://x.com/Adam38363368936/status/2020530975072264442) — Adam38363368936 · `Seedance 2.0` · 来源 `zerolu`
 - [Mountain Dew Spark 涂鸦广告](https://x.com/Caden_Flux/status/2093959770579554517) — @Caden_Flux · `Seedance 2.0` · 来源 `learnprompt`
+- [豆包 Seedance 2.0 mini 古风舞蹈首尾帧](https://x.com/PixelAigc/status/2123411797315359165) — @PixelAigc · `Seedance 2.0 mini` · 来源 `learnprompt`
 
 ### 动漫 / 风格化（10）
 
@@ -233,6 +234,6 @@
 
 | 来源仓库 | 许可 | 完整提示词 | 仅链接 |
 |---|---|---:|---:|
-| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 165 | 0 |
+| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 166 | 0 |
 | [zerolu](https://github.com/ZeroLu/awesome-seedance) | MIT | 29 | 0 |
 | [youmind](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) | CC-BY-4.0 | 6 | 0 |

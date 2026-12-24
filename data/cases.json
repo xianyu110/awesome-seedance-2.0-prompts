@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.0-prompts",
  "model": "Seedance 2.0",
- "updated_at": "2026-12-20",
- "count": 200,
+ "updated_at": "2026-12-24",
+ "count": 201,
  "sources": [
   {
    "id": "beatapi",
@@ -70,7 +70,7 @@
  ],
  "source_counts": {
   "learnprompt": {
-   "full": 165,
+   "full": 166,
    "link-only": 0
   },
   "zerolu": {
@@ -6662,6 +6662,39 @@
    "duration": null,
    "ratio": null,
    "image": "https://media.goodcase.ai/cases/72d231948cd0.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "b56f12d7ad",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:57f23e3d4e3ddf56",
+    "t:6763e68c8ef9a786",
+    "x:2123411797315359165"
+   ],
+   "mode": "full",
+   "prompt": "首尾帧\n\n开场：少女身体90度前倾，右腿在身后笔直抬高，双手做优雅兰花指手势，右手置于左脸旁，左手向右上方伸出，姿态典雅。\n\n随后右腿向右侧划弧扫腿后放下，带动身体180度转身，变成90度后仰姿势；右手挥至身体右下侧，左手从下往上划圆弧伸至额前，抬头合眼，大幅度摆肩两次，发饰轻微晃动。\n\n接着左腿向前抬高屈膝，脚尖勾起；双手在胸前短暂交叉后缓缓划弧举高至头顶上方，手腕自然旋转，手指舒展。\n\n随后左腿向右侧划弧扫腿，带动身体顺着扫腿方向平稳转一圈；顺势直起身体，抬左腿跨一大步，再缓缓转一圈，左手在头顶上方划弧运掌，右手在胸前划弧运掌。\n\n接着抬右腿跨一大步，同时缓缓转一圈，身体逐渐俯身前倾，双手向头顶后方伸出并合掌。\n\n停下后，双手保持优雅指法置于左肩上方，右手略高于左手，手腕自然旋转一周；随后右手甩向身体右下方，左手向左上方屈伸两次。\n\n身体猛然转向左侧，大幅度甩头一圈；随后俯身弯腰，右手从头顶向下划圆弧，经过脚踝后向身体右侧展开广袖，带动身体转向右侧。\n\n接着右手向右侧顶肘一次，左手在身体左侧大幅度摆臂两周，广袖带风。\n\n身体90度后仰，右腿向上屈膝，双手轮流用手背从下往上轻拂脸颊，同时缓缓转一圈；随后轻跳一下，双手旋转手腕从腰后绕至胸前，右手手肘向上顶，手指轻绕脖子一周，落地后直起身体。\n\n碎步慢走，脸转向右侧，右手握拳从左往右拂过脸前并张开五指；随后脸转向左侧，左手伸出食指与中指，从右脸颊轻掠过左眉再到左肩，抬头。\n\n大风吹过，长发飞扬，蓦然转身，合眼微笑。\n\n镜头保持中景跟拍，轻微环绕，动作之间过渡流畅，脚步贴地真实，裙摆和长发自然飘动，避免穿模，避免脸部变形，避免肢体扭曲。 。",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@PixelAigc",
+    "url": null
+   },
+   "title": "豆包 Seedance 2.0 mini 古风舞蹈首尾帧",
+   "title_zh": "豆包 Seedance 2.0 mini 古风舞蹈首尾帧",
+   "title_en": null,
+   "original_url": "https://x.com/PixelAigc/status/2123411797315359165",
+   "video_url": "https://media.goodcase.ai/cases/f0832fd46a99.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/6bb1fc6eb1e6.jpg",
+   "model": "Seedance 2.0 mini",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/6bb1fc6eb1e6.jpg",
    "category": "动作 / 武打",
    "also_in": []
   }

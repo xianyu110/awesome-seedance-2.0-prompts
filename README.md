@@ -27,7 +27,7 @@
 
 > 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。图片为原帖/官方外链，提示词点开即可复制。
 
-**当前合计 201 条案例**（2026-12-24 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+**当前合计 202 条案例**（2026-12-28 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
 
 ### 🖼️ 图文案例速览（打开即看）
 
@@ -539,7 +539,7 @@ IMPORTANT GENERATION REQUIREMENTS:
 
 ---
 
-### 电影 / 剧情（72）
+### 电影 / 剧情（73）
 
 **[ 女子在动物园拍照时遭狮子突袭 ](https://x.com/Aiwithmaha/status/2111646777187450940)** · @@Aiwithmaha
 
@@ -1378,7 +1378,7 @@ premium UGC-style bitbyte ad showing a young professional taking a relaxing brea
 
 ---
 
-> 以上为图文速览（每类最多 10 条，共 30 条）。完整 **201** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。
+> 以上为图文速览（每类最多 10 条，共 30 条）。完整 **202** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。
 
 同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
 <!-- SYNC:END -->

@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.0-prompts",
  "model": "Seedance 2.0",
- "updated_at": "2026-12-24",
- "count": 201,
+ "updated_at": "2026-12-28",
+ "count": 202,
  "sources": [
   {
    "id": "beatapi",
@@ -70,7 +70,7 @@
  ],
  "source_counts": {
   "learnprompt": {
-   "full": 166,
+   "full": 167,
    "link-only": 0
   },
   "zerolu": {
@@ -6696,6 +6696,39 @@
    "ratio": null,
    "image": "https://media.goodcase.ai/cases/6bb1fc6eb1e6.jpg",
    "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "943831686c",
+   "added_at": "2026-12-28",
+   "keys": [
+    "fp:9f1064f59a4e3013",
+    "t:0ca21c0c5b5d9e61",
+    "x:2136330696885219421"
+   ],
+   "mode": "full",
+   "prompt": "Create a cinematic, ultra-realistic fantasy adventure featuring a young woman with long dark brown hair, wearing a simple beige medieval-style outfit, standing on an ancient stone bridge above a deep volcanic canyon. The surroundings are filled with enormous dark mountains, glowing lava rivers, smoke, and dramatic golden sunlight. Suddenly, the stone bridge begins to collapse, and the girl desperately grabs the edge to save herself. A gigantic, mysterious black dragon with glowing amber eyes emerges from the darkness and gently wraps its powerful tail around her to rescue her. The dragon slowly brings her to safety and lowers its enormous head toward her. The girl looks into the dragon's eyes with fear, surprise, and curiosity, then gently touches its face. The dragon shows a peaceful and protective expression, creating an emotional bond between them. Include breathtaking cinematic camera movements, realistic facial expressions, detailed dragon scales, natural character movements, dramatic lighting, and spectacular fantasy environments. Maintain consistent character and dragon designs throughout the video, with high-quality 3D animation, 4K cinematic visuals, and no text or watermark.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@ItsAnayaNoor",
+    "url": null
+   },
+   "title": "火山石桥崩塌，黑龙救出少女",
+   "title_zh": "火山石桥崩塌，黑龙救出少女",
+   "title_en": null,
+   "original_url": "https://x.com/ItsAnayaNoor/status/2136330696885219421",
+   "video_url": "https://media.goodcase.ai/cases/cd352d4897b3.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/703379d84685.jpg",
+   "model": "Seedance 2.0",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/703379d84685.jpg",
+   "category": "电影 / 剧情",
    "also_in": []
   }
  ]

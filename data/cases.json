@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.0-prompts",
  "model": "Seedance 2.0",
- "updated_at": "2026-12-28",
- "count": 202,
+ "updated_at": "2026-12-29",
+ "count": 203,
  "sources": [
   {
    "id": "beatapi",
@@ -70,7 +70,7 @@
  ],
  "source_counts": {
   "learnprompt": {
-   "full": 167,
+   "full": 168,
    "link-only": 0
   },
   "zerolu": {
@@ -6728,6 +6728,39 @@
    "duration": null,
    "ratio": null,
    "image": "https://media.goodcase.ai/cases/703379d84685.jpg",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "cd761a9797",
+   "added_at": "2026-12-29",
+   "keys": [
+    "fp:f19ad598a2f87da2",
+    "t:2d47fc343e90fb2b",
+    "x:2137060460990026132"
+   ],
+   "mode": "full",
+   "prompt": "Create a high-quality cinematic 3D animated fantasy adventure featuring a cute little girl, around 3 years old, with big expressive brown eyes, soft round cheeks, dark brown hair styled in a tiny bun with a small flower accessory, wearing a beautiful cream-colored dress. She is exploring a magical tropical jungle filled with giant green trees, colorful exotic flowers, glowing plants, and warm sunlight filtering through the leaves. At the beginning, show the little girl happily playing beside a gigantic emerald-green serpent with beautiful detailed scales, large expressive eyes, and a friendly but mysterious appearance. The serpent slowly opens its mouth and raises its long neck, surprising the little girl. She giggles, runs playfully through the jungle, and hides behind enormous pink and purple tropical leaves while the giant serpent follows her playfully. Suddenly, the little girl discovers a large green leaf floating on a beautiful jungle stream. She sits on the leaf like a tiny boat and enjoys a magical ride through the forest, laughing with excitement as water splashes gently around her. Transition into a breathtaking fantasy scene where a magnificent giant white ice dragon with enormous feather-like wings, sparkling icy blue scales, glowing blue eyes, and a beautiful crystal crown emerges from the clouds. Show the dragon flying majestically through the sky above a turquoise lagoon surrounded by tropical mountains. The little girl encounters the magnificent ice dragon, which gently protects her with its enormous wings. In the final magical scene, the ice dragon spreads its wings and releases a spectacular stream of sparkling blue magical ice energy across the jungle, creating a beautiful frozen waterfall effect. The little girl stands safely beside the dragon, smiling with wonder and excitement. End with the friendly green serpent and the majestic white ice dragon appearing together beside the little girl, creating a heartwarming magical friendship moment. Use ultra-detailed 3D animation, adorable character expressions, realistic natural movements, cinematic camera movements, smooth transitions, beautiful lighting, vibrant fantasy colors, realistic water physics, detailed textures, depth of field, and premium animated movie quality similar to a major Hollywood 3D animated fantasy film. Maintain perfect character consistency throughout the entire video. No scary scenes, no violence, no distorted characters, no text, and no watermark.\nRecommended Settings:\nDuration: 25–30 seconds\nAspect Ratio: 16:9\nStyle: Cinematic 3D Animation\nQuality: Ultra HD, 4K\nCamera: Smooth cinematic tracking and aerial shots\nMood: Magical, Cute, Fantasy Adventure",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@ItsAnayaNoor",
+    "url": null
+   },
+   "title": "小女孩与绿蛇、冰龙的丛林奇遇",
+   "title_zh": "小女孩与绿蛇、冰龙的丛林奇遇",
+   "title_en": null,
+   "original_url": "https://x.com/ItsAnayaNoor/status/2137060460990026132",
+   "video_url": "https://media.goodcase.ai/cases/0dbe2ae82712.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/5988b954accf.jpg",
+   "model": "Seedance 2.0",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/5988b954accf.jpg",
    "category": "电影 / 剧情",
    "also_in": []
   }

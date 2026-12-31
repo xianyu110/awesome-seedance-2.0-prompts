@@ -1,7 +1,7 @@
 # 自动同步案例库（Seedance 2.0）
 
 > 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
-> 共 **203** 条案例，最后同步：**2026-12-29**。结构化数据见 `data/cases.json`。
+> 共 **205** 条案例，最后同步：**2026-12-31**。结构化数据见 `data/cases.json`。
 
 ## 案例目录
 
@@ -137,7 +137,7 @@
 - [2.1. MUJI Brand Promotional Video](https://x.com/op7418/status/2021260675960504802?s=20) — op7418 · `Seedance 2.0` · 来源 `zerolu`
 - [Stylized 3D Animation: Old Man and Pigeon](https://x.com/AIwithJames/status/2087756963258278211) — @AIwithJames · `Seedance 2.0` · 来源 `learnprompt`
 
-### 电影 / 剧情（79）
+### 电影 / 剧情（81）
 
 - [女子在动物园拍照时遭狮子突袭](https://x.com/Aiwithmaha/status/2111646777187450940) — @Aiwithmaha · `Seedance 2.0` · 来源 `learnprompt`
 - [电影感酸种面包烘焙延时摄影](https://x.com/Caden_Flux/status/2070862852735594771) — @Caden_Flux · `Seedance 2.0` · 来源 `learnprompt`
@@ -218,6 +218,8 @@
 - [90 年代迪士尼风格森林动画](https://x.com/samaote/status/2080638821557731785) — @samaote · `Seedance 2.0` · 来源 `learnprompt`
 - [火山石桥崩塌，黑龙救出少女](https://x.com/ItsAnayaNoor/status/2136330696885219421) — @ItsAnayaNoor · `Seedance 2.0` · 来源 `learnprompt`
 - [小女孩与绿蛇、冰龙的丛林奇遇](https://x.com/ItsAnayaNoor/status/2137060460990026132) — @ItsAnayaNoor · `Seedance 2.0` · 来源 `learnprompt`
+- [海风吹起长发的白衣少女沙滩肖像](https://x.com/ZyrenaNoor/status/2137744477683089587) — @ZyrenaNoor · `Seedance 2.0` · 来源 `learnprompt`
+- [黄昏海边黑裙女子半身肖像](https://x.com/ZyrenaNoor/status/2137412947806970014) — @ZyrenaNoor · `Seedance 2.0` · 来源 `learnprompt`
 
 ### 角色 / 一致性（2）
 
@@ -236,6 +238,6 @@
 
 | 来源仓库 | 许可 | 完整提示词 | 仅链接 |
 |---|---|---:|---:|
-| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 168 | 0 |
+| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 170 | 0 |
 | [zerolu](https://github.com/ZeroLu/awesome-seedance) | MIT | 29 | 0 |
 | [youmind](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) | CC-BY-4.0 | 6 | 0 |

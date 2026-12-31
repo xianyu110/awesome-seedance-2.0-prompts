@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.0-prompts",
  "model": "Seedance 2.0",
- "updated_at": "2026-12-29",
- "count": 203,
+ "updated_at": "2026-12-31",
+ "count": 205,
  "sources": [
   {
    "id": "beatapi",
@@ -70,7 +70,7 @@
  ],
  "source_counts": {
   "learnprompt": {
-   "full": 168,
+   "full": 170,
    "link-only": 0
   },
   "zerolu": {
@@ -6761,6 +6761,72 @@
    "duration": null,
    "ratio": null,
    "image": "https://media.goodcase.ai/cases/5988b954accf.jpg",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "5e74b7c526",
+   "added_at": "2026-12-31",
+   "keys": [
+    "fp:94428daaca0165a4",
+    "t:d12fccc13f3a13f0",
+    "x:2137744477683089587"
+   ],
+   "mode": "full",
+   "prompt": "Create an ultra-realistic, high-quality beach portrait using the uploaded reference image. Preserve the exact facial identity, facial features, natural skin texture, and hairstyle of the reference person.\n\nA beautiful young woman with long, naturally flowing jet-black hair, wearing a simple white fitted short-sleeve T-shirt, light blue denim jeans, and a delicate gold necklace. She is sitting casually on a sandy beach, leaning slightly forward with one hand gently touching her hair. She has a natural, cheerful smile and is looking slightly towards the right side of the camera.\n\nHer long black hair is flowing dramatically in the ocean breeze, with a few strands naturally crossing her face. Beautiful ocean waves, soft sandy beach, distant green coastline, and a clear pale-blue sky in the background.\n\nPhotography style: Professional DSLR photography, candid lifestyle portrait, natural daylight, soft cinematic lighting, realistic skin details, 85mm portrait lens, shallow depth of field, beautifully blurred background, photorealistic, 8K resolution.\n\nComposition: Vertical 9:16 portrait, waist-up framing, natural relaxed pose, realistic proportions.\n\nImportant: Keep the reference face 100% consistent. Do not change facial identity, hairstyle, or natural facial expressions. Avoid artificial beauty filters, cartoon effects, or excessive retouching.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@ZyrenaNoor",
+    "url": null
+   },
+   "title": "海风吹起长发的白衣少女沙滩肖像",
+   "title_zh": "海风吹起长发的白衣少女沙滩肖像",
+   "title_en": null,
+   "original_url": "https://x.com/ZyrenaNoor/status/2137744477683089587",
+   "video_url": "https://media.goodcase.ai/cases/5fda92e15d46.jpg",
+   "poster_url": null,
+   "model": "Seedance 2.0",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "c8d376071f",
+   "added_at": "2026-12-31",
+   "keys": [
+    "fp:f29fa5f013844cf4",
+    "t:9befbcf474680ad7",
+    "x:2137412947806970014"
+   ],
+   "mode": "full",
+   "prompt": "Create an ultra-realistic, high-end cinematic portrait of a beautiful young woman standing beside a peaceful ocean during golden hour sunset. She has long, naturally flowing dark brown hair with soft loose strands gently moving in the sea breeze, expressive light grey-blue eyes, delicate natural facial features, and a subtle, elegant smile.\n\nShe is wearing an elegant black off-shoulder dress featuring delicate sheer puff sleeves, soft ruffled neckline, and a graceful flowing design. Her hands are gently holding the thin black neckline strap near her chest, creating a natural and relaxed pose.\n\nBackground: A breathtaking seaside sunset with the golden sun positioned near the horizon on the left, shimmering golden reflections across calm ocean water, distant mountains, and a soft pastel peach and golden sky.\n\nLighting: Warm natural golden-hour lighting, soft sunlight illuminating her face and hair, beautiful golden rim light, realistic skin texture, delicate shadows, professional portrait photography.\n\nCamera & Quality: Vertical 2:3 composition, medium close-up portrait, eye-level camera angle, 85mm portrait lens, shallow depth of field, sharp focus on eyes, beautifully blurred ocean background, photorealistic details, professional DSLR photography, cinematic color grading, 8K quality.\n\nImportant: Maintain the exact facial identity of the uploaded reference image. Preserve original facial features, hairstyle, expression, and natural appearance. Do not alter facial structure or introduce a different person. Keep the pose, black outfit, sunset location, and overall composition as close to the reference as possible.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@ZyrenaNoor",
+    "url": null
+   },
+   "title": "黄昏海边黑裙女子半身肖像",
+   "title_zh": "黄昏海边黑裙女子半身肖像",
+   "title_en": null,
+   "original_url": "https://x.com/ZyrenaNoor/status/2137412947806970014",
+   "video_url": "https://media.goodcase.ai/cases/53ba2c27799e.jpg",
+   "poster_url": null,
+   "model": "Seedance 2.0",
+   "duration": null,
+   "ratio": null,
+   "image": null,
    "category": "电影 / 剧情",
    "also_in": []
   }

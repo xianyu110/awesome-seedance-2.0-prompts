@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.0-prompts",
  "model": "Seedance 2.0",
- "updated_at": "2026-12-31",
- "count": 205,
+ "updated_at": "2027-01-01",
+ "count": 207,
  "sources": [
   {
    "id": "beatapi",
@@ -70,7 +70,7 @@
  ],
  "source_counts": {
   "learnprompt": {
-   "full": 170,
+   "full": 172,
    "link-only": 0
   },
   "zerolu": {
@@ -6827,6 +6827,72 @@
    "duration": null,
    "ratio": null,
    "image": null,
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "5685919bef",
+   "added_at": "2027-01-01",
+   "keys": [
+    "fp:7ec464af2143bf3e",
+    "t:f3ceadad94737f7c",
+    "x:2071977017474789557"
+   ],
+   "mode": "full",
+   "prompt": "Main subject: young Korean woman, early 20s, natural everyday appearance, faded charcoal-grey sleeveless crop top, loose high-waisted light-wash jeans, black canvas sneakers, black cord necklace, black wavy hair in a messy side ponytail with wispy bangs. Realistic skin texture, minimal makeup, warm and approachable personality. Maintain consistent identity, clothing, hairstyle, and appearance throughout the entire video.\nLocation: Authentic Korean residential neighborhood during a calm late morning. Narrow concrete alleys, low-rise homes, small terraces, potted plants, laundry lines, bicycles, utility poles, overhead wires, mature trees casting moving shadows, quiet residential atmosphere. No stores, advertisements, cafés, crowds, or commercial activity.\nVisual Style: Ultra-realistic documentary realism. Genuine candid behavior. Natural body language. Unscripted slice-of-life feeling. Strong environmental authenticity. Rich real-world details and believable human motion.\nCamera Style: Early-2000s consumer DV camcorder aesthetic. Friend casually recording everyday moments. Heavy handheld shake, imperfect framing, frequent autofocus hunting, lens breathing, exposure pumping when moving between sun and shade, occasional motion blur, subtle rolling shutter, mild digital compression artifacts, faded colors, soft contrast, slight sensor noise. No stabilization. No cinematic camera moves. No modern color grading.\n00:00–00:02\nOutside a small house entrance. She sits on a low concrete wall adjusting her ponytail with both hands raised. A light breeze moves loose strands of hair. She smiles naturally while the camera struggles to hold focus.\n00:02–00:04\nThe camera follows her into a narrow alley lined with potted plants and concrete walls. She notices a stray cat approaching and crouches down. Framing drifts off-center as the operator tries to keep up.\n00:04–00:06\nShe gently pets and feeds the cat. Autofocus repeatedly shifts between her face and the animal. Morning sunlight flickers through leaves overhead.\n00:06–00:08\nSmall front yard beside her house. She hangs laundry on a clothesline while fabrics sway in the breeze. Exposure changes as clouds briefly pass overhead.\n00:08–00:10\nOn a quiet terrace with a ceramic coffee cup. She sits comfortably watching the neighborhood, occasionally brushing hair behind her ear. Loose handheld side angle with natural camera drift.\n00:10–00:12\nClose side profile. Someone off-camera greets her. She turns, raises her hand, smiles warmly, and casually says, “Annyeong.” The camera catches the moment slightly late.\n00:12–00:15\nWalking slowly down a tree-lined residential lane holding her coffee cup. She notices the camera, gives a small genuine smile, then looks away and continues walking. Recording cuts abruptly to black mid-motion as if the camcorder was switched off.\n\nAudio: Natural ambient sound only — morning birds, distant motorcycles, light wind, leaves rustling, faint neighborhood",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@john_my07",
+    "url": null
+   },
+   "title": "韩国女性生活切片风格 DV 摄像机质感",
+   "title_zh": "韩国女性生活切片风格 DV 摄像机质感",
+   "title_en": null,
+   "original_url": "https://x.com/john_my07/status/2071977017474789557",
+   "video_url": "https://media.goodcase.ai/cases/64aa7ed260b7.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/b345ee67bdc9.jpg",
+   "model": "Seedance 2.0",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/b345ee67bdc9.jpg",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "aa21ddebb1",
+   "added_at": "2027-01-01",
+   "keys": [
+    "fp:01c6a39ef79af974",
+    "t:49313322bf893c4e",
+    "x:2043632422437474562"
+   ],
+   "mode": "full",
+   "prompt": "A high-end cinematic commercial featuring a consistent male throughout. Photorealistic style, 4K resolution, shallow depth of field, realistic lighting, and shadows.\n\n0–2s: In a crowded, noisy subway. Chaotic environment with people pushing and moving. Slight",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@itsPolloAI",
+    "url": null
+   },
+   "title": "电影级男性商业广告 - 地铁场景",
+   "title_zh": "电影级男性商业广告 - 地铁场景",
+   "title_en": null,
+   "original_url": "https://x.com/itsPolloAI/status/2043632422437474562",
+   "video_url": "https://media.goodcase.ai/cases/0b48fa8f49f9.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/4820cbdde1cb.jpg",
+   "model": "Seedance 2.0",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/4820cbdde1cb.jpg",
    "category": "电影 / 剧情",
    "also_in": []
   }
